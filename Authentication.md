@@ -1,4 +1,3 @@
-# Authentication
 How it works?
 
 User login to facebook on their mobile app -> Sends FbToken -> Server Validates FbToken with Facebook -> If Valid, Server returns JWT to user.
